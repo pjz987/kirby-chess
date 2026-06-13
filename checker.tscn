@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c15yfrhqrtomj"]
+
+[ext_resource type="Texture2D" uid="uid://v0qkkmyb8585" path="res://checkers.png" id="1_m7f5f"]
+[ext_resource type="Script" uid="uid://qh1q06a7m36s" path="res://checker.gd" id="2_m4eg1"]
+
+[node name="Checker" type="Sprite2D" unique_id=601668789]
+texture = ExtResource("1_m7f5f")
+hframes = 2
+script = ExtResource("2_m4eg1")

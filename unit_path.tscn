@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bhfmrya0vcibl"]
+
+[sub_resource type="TileSet" id="TileSet_7t0kq"]
+
+[node name="UnitPath" type="TileMapLayer" unique_id=1523611099]
+tile_set = SubResource("TileSet_7t0kq")

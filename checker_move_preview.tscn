@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dhxm3age654h7"]
+
+[ext_resource type="Texture2D" uid="uid://bxg7jh1qgr4cx" path="res://checker-move-preview.png" id="1_cjjvq"]
+
+[node name="CheckerMovePreview" type="Sprite2D" unique_id=1786717715]
+texture = ExtResource("1_cjjvq")
