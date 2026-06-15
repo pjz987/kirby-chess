@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dfiu24lvi31gt"]
+
+[ext_resource type="Script" uid="uid://crlxoxqb4r5r8" path="res://controller.gd" id="1_dd4ha"]
+[ext_resource type="PackedScene" uid="uid://cldoyysmrrqyt" path="res://chess_board.tscn" id="1_jldtq"]
+[ext_resource type="PackedScene" uid="uid://c15yfrhqrtomj" path="res://checker.tscn" id="2_n1geg"]
+
+[node name="Controller" type="Node2D" unique_id=1854632687 node_paths=PackedStringArray("checker")]
+script = ExtResource("1_dd4ha")
+checker = NodePath("Checker")
+
+[node name="ChessBoard" parent="." unique_id=267384778 node_paths=PackedStringArray("checker") instance=ExtResource("1_jldtq")]
+checker = NodePath("../Checker")
+
+[node name="Checker" parent="." unique_id=601668789 instance=ExtResource("2_n1geg")]
