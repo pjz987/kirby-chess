@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://qh1q06a7m36s" path="res://checker.gd" id="2_m4eg1"]
 
 [node name="Checker" type="Sprite2D" unique_id=601668789]
+visible = false
 texture = ExtResource("1_m7f5f")
 hframes = 2
 script = ExtResource("2_m4eg1")
